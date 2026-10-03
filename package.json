@@ -1,0 +1,62 @@
+{
+  "name": "iso-data",
+  "version": "0.1.0",
+  "description": "Zero-dependency countries, currencies, languages and timezones data with localized names",
+  "author": {
+    "name": "Jose Barcos",
+    "email": "jose@openloops.xyz",
+    "url": "https://github.com/jbarcosdev"
+  },
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "data:fetch": "node scripts/fetch-data.mjs",
+    "data:build": "node scripts/build-data.mjs",
+    "data:update": "yarn data:fetch && yarn data:build",
+    "build": "yarn data:build && tsup src/index.ts --format cjs,esm --minify && tsc --emitDeclarationOnly",
+    "test": "yarn build && node --test \"test/**/*.test.mjs\"",
+    "prepublishOnly": "yarn test",
+    "check-size": "npm pack --dry-run",
+    "release": "npm version patch && npm publish --access public",
+    "push": "git push --follow-tags"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "sideEffects": false,
+  "keywords": [
+    "country",
+    "countries",
+    "currency",
+    "currencies",
+    "language",
+    "languages",
+    "timezone",
+    "timezones",
+    "iso-3166",
+    "iso-4217",
+    "iso-639",
+    "geonames",
+    "intl",
+    "locale",
+    "i18n",
+    "zero-dependency",
+    "typescript",
+    "nodejs",
+    "browser",
+    "deno"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jbarcosdev/iso-data.git"
+  }
+}
