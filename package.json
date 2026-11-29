@@ -1,6 +1,6 @@
 {
   "name": "iso-data",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency countries, currencies, languages and timezones data with localized names",
   "author": {
     "name": "Jose Barcos",
