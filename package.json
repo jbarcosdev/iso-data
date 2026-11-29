@@ -21,7 +21,7 @@
     "test": "yarn build && node --test \"test/**/*.test.mjs\"",
     "prepublishOnly": "yarn test",
     "check-size": "npm pack --dry-run",
-    "release": "npm version patch && npm publish --access public",
+    "release": "npm version patch",
     "push": "git push --follow-tags"
   },
   "devDependencies": {
@@ -29,6 +29,7 @@
     "tsup": "^8.5.1",
     "typescript": "^6.0.3"
   },
+  "packageManager": "yarn@4.14.1",
   "engines": {
     "node": ">=22.0.0"
   },
