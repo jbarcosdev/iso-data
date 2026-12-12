@@ -2,6 +2,12 @@
 
 All notable changes to `iso-data` are written here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com) and the versions follow [semantic versioning](https://semver.org).
 
+## 0.2.0
+
+### Changed
+
+- The minimum Node version is now 24.
+
 ## 0.1.1
 
 ### Changed
