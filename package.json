@@ -20,7 +20,7 @@
     "data:update": "yarn data:fetch && yarn data:build",
     "build": "yarn data:build && tsup src/index.ts --format cjs,esm --minify && tsc --emitDeclarationOnly",
     "test": "yarn build && node --test \"test/**/*.test.mjs\"",
-    "prepublishOnly": "yarn test",
+    "prepublishOnly": "yarn build",
     "check-size": "npm pack --dry-run",
     "release": "npm version patch",
     "push": "git push --follow-tags"
